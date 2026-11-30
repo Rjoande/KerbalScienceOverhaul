@@ -229,6 +229,8 @@ KSO_GEP
 
 Notably, **KSO_JNSQ also contains many generic results for stock planets**, meaning it can benefit players even if they are not using JNSQ.
 
+**JNSQ-Reborn** works as is. It gives its bodies internal names such as `JNSQKerbin` and `JNSQMun`, but science results are matched anywhere in the subject name, so the JNSQ results from `KSO_JNSQ` and `KSO_CrowdSourcedScience` still apply without any renaming patch.
+
 ---
 
 ### Updating
