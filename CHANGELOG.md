@@ -2,6 +2,17 @@
 
 All notable changes to Kerbal Science Overhaul. Each entry matches the notes of the corresponding [GitHub release](https://github.com/Rjoande/KerbalScienceOverhaul/releases).
 
+## v1.3.2 (unreleased)
+
+- **GEP "two suns" results (Bluedog atmosphere and solar observatory experiments):** the two texts about choosing between two suns were keyed to every body in high orbit, so they also showed around Kerbin in games without GEP. They now apply only in orbit around the bodies of the Grannus system, as a fallback below each body's own texts.
+
+- **Bluedog microwave spectrometer (JNSQ pack):** the nine "microwave oven" jokes are now regular `default` results instead of a low-orbit-only group that the plugin showed too often.
+
+- **Bug fix: dead result keys.** Eleven results never matched because of a wrong letter case or a missing `In` in the key, so the game never showed them. They now apply as intended:
+  - stock barometer in low and high Kerbin orbit;
+  - Bluedog: Eve trapped radiation, Gilly ion/electron, Eeloo Geiger counter, Hale dust (Outer Planets Mods);
+  - CrowdSourced Science: Eeloo high orbit (3), Laythe shores Materials Bay, Ike lowlands Mystery Goo.
+
 ## v1.3.1
 
 - **Bluedog results for JNSQ biomes (core):** the `Bluedog_DB/JNSQbiomes` folder now loads only when JNSQ is installed. 13 keys that had escaped the JNSQ re-keying are converted, and two misspelled keys now match their biomes.
