@@ -2,7 +2,7 @@
 
 All notable changes to Kerbal Science Overhaul. Each entry matches the notes of the corresponding [GitHub release](https://github.com/Rjoande/KerbalScienceOverhaul/releases).
 
-## v1.3.2 (unreleased)
+## v1.3.2
 
 - **GEP "two suns" results (Bluedog atmosphere and solar observatory experiments):** the two texts about choosing between two suns were keyed to every body in high orbit, so they also showed around Kerbin in games without GEP. They now apply only in orbit around the bodies of the Grannus system, as a fallback below each body's own texts.
 
@@ -12,6 +12,8 @@ All notable changes to Kerbal Science Overhaul. Each entry matches the notes of 
   - stock barometer in low and high Kerbin orbit;
   - Bluedog: Eve trapped radiation, Gilly ion/electron, Eeloo Geiger counter, Hale dust (Outer Planets Mods);
   - CrowdSourced Science: Eeloo high orbit (3), Laythe shores Materials Bay, Ike lowlands Mystery Goo.
+
+- **Generic Bluedog texts that named Kerbol:** three `default` results (solar observatory, cosmic rays, solar wind) can show around any body, so in other star systems (e.g. Grannus Expansion Pack) they named the wrong star. They now say "the sun" or "the local star" (en-us and it-it).
 
 ## v1.3.1
 
