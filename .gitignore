@@ -43,3 +43,6 @@ Source/**/.vs/
 /CLAUDE.md
 /notes/
 /.claude/
+
+# release zip config for 000_MASTER/tools/make_release.py (local)
+release.json
