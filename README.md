@@ -1,6 +1,9 @@
-# Kerbal Science Overhaul
+![Kerbal Science Overhaul](https://rjoande.github.io/headers/kso.jpg)
 
-<p align="center"><img src="images/KSOa.png" width="560" alt="Kerbal Science Overhaul logo"></p>
+[![CKAN](https://img.shields.io/badge/CKAN-indexed-3fa34d?labelColor=1b2130)](https://github.com/KSP-CKAN/CKAN-meta/tree/master/KerbalScienceOverhaul)
+[![Version](https://img.shields.io/github/v/release/Rjoande/KerbalScienceOverhaul?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/KerbalScienceOverhaul/releases)
+
+# Kerbal Science Overhaul
 
 Refactored, localized, and AI-assisted science content for Kerbal Space Program
 
