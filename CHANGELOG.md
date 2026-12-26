@@ -2,6 +2,19 @@
 
 All notable changes to Kerbal Science Overhaul. Each entry matches the notes of the corresponding [GitHub release](https://github.com/Rjoande/KerbalScienceOverhaul/releases).
 
+## v1.3.3
+
+### Changed
+- The original science texts for GEP and Deep Space Stories are now licensed under CC BY-SA 4.0; the plugin and functional configs stay MIT.
+
+### Fixed
+- The core, CrowdSourced Science and JNSQ texts were wrongly labelled MIT: they are now CC BY-NC-SA 4.0, like the mods they come from, and credit their authors.
+- Stock results repeated in the CrowdSourced Science and JNSQ packs now use the game's own translated texts.
+- Some results showed a localization code instead of their text: GEP photometers (Bluedog, Tantares), the "Val on Vall" jokes and 12 CrowdSourced Science lines in English.
+
+### Removed
+- HabTech 2 support is temporarily disabled for licensing reasons: its experiments go back to their own texts and are no longer merged with those of other mods.
+
 ## v1.3.2
 
 - **GEP "two suns" results (Bluedog atmosphere and solar observatory experiments):** the two texts about choosing between two suns were keyed to every body in high orbit, so they also showed around Kerbin in games without GEP. They now apply only in orbit around the bodies of the Grannus system, as a fallback below each body's own texts.
