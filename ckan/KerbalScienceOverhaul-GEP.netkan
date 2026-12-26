@@ -8,7 +8,7 @@ $kref: '#/ckan/github/Rjoande/KerbalScienceOverhaul'
 x_netkan_version_edit: '^[vV]?(?<version>.+)$'
 ksp_version_min: '1.12'
 ksp_version_max: '1.12'
-license: MIT
+license: CC-BY-SA-4.0
 resources:
   homepage: https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/
 tags:

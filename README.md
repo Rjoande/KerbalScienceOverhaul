@@ -1,6 +1,7 @@
-# Kerbal Science Overhaul
+![Kerbal Science Overhaul](https://rjoande.github.io/headers/kso.jpg)
 
-<p align="center"><img src="images/KSOa.png" width="560" alt="Kerbal Science Overhaul logo"></p>
+[![CKAN](https://img.shields.io/badge/CKAN-indexed-3fa34d?labelColor=1b2130)](https://github.com/KSP-CKAN/CKAN-meta/tree/master/KerbalScienceOverhaul)
+[![Version](https://img.shields.io/github/v/release/Rjoande/KerbalScienceOverhaul?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/KerbalScienceOverhaul/releases)
 
 Refactored, localized, and AI-assisted science content for Kerbal Space Program
 
@@ -30,6 +31,8 @@ At the same time, major planet packs such as **JNSQ** add many celestial bodies 
 | Biomes covered | 174 |
 | Supported science mods | 7 |
 | Mod components | 5 |
+
+These figures include HabTech 2, whose support is temporarily disabled (see [Supported Mods](#supported-mods)).
 
 ---
 
@@ -161,7 +164,7 @@ Prompts were applied using a structured workflow:
 * each prompt targeted **1–5 celestial bodies** depending on biome complexity
 * results were then generated and manually reviewed before integration
 
-The project repository includes the datasets and prompt templates used during this process.
+The project repository keeps the instructions, prompt templates and datasets of this process for reference only: do not use them to write new results. They asked the model to adapt texts from other mods, so some JNSQ results do (see [License](#license)). Those texts have been removed from the datasets, which now only list the keys they covered.
 
 ---
 
@@ -285,7 +288,7 @@ Supported mods include:
 
 * [Bluedog Design Bureau](https://github.com/CobaltWolf/Bluedog-Design-Bureau)
 * [Far Future Technologies](https://github.com/post-kerbin-mining-corporation/FarFutureTechnologies)
-* [HabTech 2](https://github.com/benjee10/HabTech2)
+* [HabTech 2](https://github.com/benjee10/HabTech2) – **temporarily disabled since v1.3.3** for licensing reasons: its experiments keep their own texts and are not merged with those of other mods
 * [Station Parts Expansion Redux (SSPX)](https://github.com/post-kerbin-mining-corporation/StationPartsExpansionRedux)
 * [Tantares](https://github.com/Tantares/Tantares) & [Tantares-SP](https://github.com/Tantares/TantaresSP)
 * [Universal Storage 2](https://github.com/linuxgurugamer/universal-storage-2)
@@ -346,15 +349,29 @@ Please reproduce the problem in a fresh game session first, then quit KSP before
 
 # License
 
-This project is released under the MIT License.
+Kerbal Science Overhaul contains material under different licenses. Each folder in `GameData` has a `LICENSE.txt` with the details and the full license texts.
+
+| Material | License | Author |
+|--------|--------|--------|
+| Plugin and functional configs | MIT | Rjoande |
+| `KSO_CrowdSourcedScience` | CC BY-NC-SA 4.0 | codepants, DuoDex, Olympic1; adapted by Rjoande; additional results by Aebestach |
+| Science texts in the core | CC BY-NC-SA 4.0 | CobaltWolf (Bluedog Design Bureau), Beale (Tantares); adapted by Rjoande |
+| Universal Storage II texts in the core | MIT | DMagic, Paul Kingtiger, Simon Hinton; adapted by Rjoande |
+| `KSO_JNSQ` | CC BY-NC-SA 4.0 | Rjoande, with some texts adapted from CrowdSourced Science, Bluedog Design Bureau and Station Parts Expansion Redux |
+| `KSO_GEP`, `KSO_DeepSpaceStories` | CC BY-SA 4.0 | Rjoande |
+
+Releases up to v1.3.2 labelled everything as MIT. That was a mistake for the texts from CrowdSourced Science, Bluedog Design Bureau and Tantares, which are CC BY-NC-SA 4.0.
+
+Kerbal Space Program, the Kerbals and all related characters, names, marks and settings belong to their respective owners. They appear here as fan content and are not covered by this license. This project is not affiliated with or endorsed by the owners of Kerbal Space Program.
 
 ---
 
 # Acknowledgements
 
-Kerbal Science Overhaul builds upon the work of many mod authors in the Kerbal Space Program community, including the creators of:
+Kerbal Science Overhaul builds upon the work of many mod authors in the Kerbal Space Program community:
 
-* CrowdSourced Science
-* Bluedog Design Bureau
-* Tantares
-* and many other science-related mods.
+* **codepants** (creator), **DuoDex** (previous maintainer) and **Olympic1** (current maintainer) of [Crowd Sourced Science](https://github.com/DuoDex/CrowdSourcedScience), and everyone who contributed to it. `KSO_CrowdSourcedScience` is based on CSS v6.1.
+* **CobaltWolf** and the contributors of [Bluedog Design Bureau](https://github.com/CobaltWolf/Bluedog-Design-Bureau).
+* **Beale**, author of [Tantares](https://github.com/Tantares/Tantares) and TantaresSP.
+* The authors of Universal Storage II, Station Parts Expansion Redux and Far Future Technologies.
+* **Aebestach**, for the Simplified Chinese translation and the additional results.

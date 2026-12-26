@@ -1,3 +1,8 @@
+SUPERSEDED - kept for reference only, do not use it to write new results.
+It asks the model to adapt texts from other mods, which are not ours to
+license. Those texts are no longer in references/sciencedefs, where "results"
+now holds the number of texts per key, and "lore" is gone from bodies.json.
+
 KERBAL SCIENCE OVERHAUL
 LLM GENERATION CORE INSTRUCTIONS
 
