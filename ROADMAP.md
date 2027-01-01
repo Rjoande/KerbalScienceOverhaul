@@ -8,12 +8,12 @@ Planned changes. Nothing here is a promise: order and scope may change.
 
 ## Later
 
-### Added
+### Add
 - Kerbal Konstructs launch sites in JNSQ-Reborn show their own results instead of the generic Kerbin ones.
 - Bluedog camera: specific results when flying over Kerbin.
 - HabTech 2 experiments show KSO results again, with newly written texts.
 
-### Changed
+### Change
 - Bluedog results for stock biomes missing from JNSQ now show in the closest JNSQ biome.
 - JNSQ results adapted from other mods are replaced with original texts.
 
